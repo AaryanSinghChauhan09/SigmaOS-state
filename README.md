@@ -1,6 +1,6 @@
 # SigmaOS-state
 
-SigmaOS state component (Arch Linux inspired)
+SigmaOS state component (SigmaOS inspired)
 
 - **Category:** Documentation
 - **Engine:** meta_concept
