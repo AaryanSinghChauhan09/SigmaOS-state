@@ -72,7 +72,7 @@ fn test_state_index_queries() {
     let idx = scan_state(dir.path()).unwrap();
     assert_eq!(idx.len(), 2);
     assert_eq!(idx.in_repo("core").len(), 2);
-    assert!(idx.is_empty() == false);
+    assert!(!idx.is_empty());
 }
 
 #[test]
