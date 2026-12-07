@@ -17,4 +17,4 @@ pub mod state;
 
 pub use error::StateError;
 pub use pkgbuild::PkgbuildInfo;
-pub use state::{PackageEntry, RepoArch, StateIndex, scan_state};
+pub use state::{scan_state, PackageEntry, RepoArch, StateIndex};

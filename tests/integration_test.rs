@@ -2,7 +2,7 @@
 
 use std::path::Path;
 
-use state::{PackageEntry, RepoArch, scan_state};
+use state::{scan_state, PackageEntry, RepoArch};
 
 fn mkr(root: &Path, repo_arch: &str, pkg: &str, extra_files: &[&str]) {
     let d = root.join(repo_arch).join(pkg);
@@ -24,7 +24,12 @@ fn mkr(root: &Path, repo_arch: &str, pkg: &str, extra_files: &[&str]) {
 #[test]
 fn test_scan_full_state_tree() {
     let dir = tempfile::tempdir().unwrap();
-    mkr(dir.path(), "core-x86_64", "linux", &["config", "patches/a.patch"]);
+    mkr(
+        dir.path(),
+        "core-x86_64",
+        "linux",
+        &["config", "patches/a.patch"],
+    );
     mkr(dir.path(), "extra-x86_64", "firefox", &["firefox.desktop"]);
     mkr(dir.path(), "multilib-x86_64", "lib32-glibc", &[]);
     // Non-package dirs are ignored.

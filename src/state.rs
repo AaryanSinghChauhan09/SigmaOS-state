@@ -5,7 +5,7 @@
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-use crate::pkgbuild::{PkgbuildInfo, parse_pkgbuild};
+use crate::pkgbuild::{parse_pkgbuild, PkgbuildInfo};
 use crate::StateError;
 
 /// A `<repo>-<arch>` pair parsed from a directory name.
@@ -77,10 +77,7 @@ impl StateIndex {
 
     /// All packages in a repo (any arch).
     pub fn in_repo(&self, repo: &str) -> Vec<&PackageEntry> {
-        self.packages
-            .values()
-            .filter(|p| p.repo == repo)
-            .collect()
+        self.packages.values().filter(|p| p.repo == repo).collect()
     }
 
     /// Total package count.
@@ -205,7 +202,12 @@ mod tests {
     #[test]
     fn test_scan_state() {
         let dir = tempfile::tempdir().unwrap();
-        mkr(dir.path(), "core-x86_64", "linux", &["config", "patches/fix.patch"]);
+        mkr(
+            dir.path(),
+            "core-x86_64",
+            "linux",
+            &["config", "patches/fix.patch"],
+        );
         mkr(dir.path(), "extra-any", "bash-completion", &[]);
         let idx = scan_state(dir.path()).unwrap();
         assert_eq!(idx.len(), 2);

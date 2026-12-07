@@ -83,7 +83,10 @@ fn array_values(v: &str) -> Vec<String> {
     if !v.starts_with('(') {
         return vec![unquote(v)];
     }
-    let inner = v.trim_start_matches('(').trim_end_matches(')').trim_end_matches(';');
+    let inner = v
+        .trim_start_matches('(')
+        .trim_end_matches(')')
+        .trim_end_matches(';');
     inner
         .split_whitespace()
         .map(|s| s.trim_matches(|c| c == '"' || c == '\''))
