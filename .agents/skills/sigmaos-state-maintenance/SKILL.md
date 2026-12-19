@@ -1,6 +1,6 @@
 ---
 name: sigmaos-state-maintenance
-description: Maintain SigmaOS-state (system): SigmaOS state component (SigmaOS inspired)
+description: "Maintain SigmaOS-state (system): SigmaOS state component (SigmaOS inspired)"
 ---
 
 # SigmaOS-state Maintenance & Parity Skill
