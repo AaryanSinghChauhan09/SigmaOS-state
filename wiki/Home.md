@@ -1,6 +1,6 @@
 # SigmaOS-state
 
-SigmaOS state component (SigmaOS inspired)
+Error types for the state component.
 
 ## Overview
 
