@@ -3,7 +3,7 @@ name = "SigmaOS-state"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS state component (SigmaOS inspired)"
+description = "Error types for the state component"
 upstream = ["https://github.com/archlinux/state"]
 
 [contract]
