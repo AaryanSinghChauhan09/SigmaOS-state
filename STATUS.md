@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS state component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/state`: the git packaging repository
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-state` · Version `0.1.0` · Kind `meta_concept` · Category `Documentation`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
