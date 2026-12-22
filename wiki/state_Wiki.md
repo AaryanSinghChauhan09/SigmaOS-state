@@ -4,7 +4,7 @@ SigmaOS state component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** repo-state-index, pkgbuild-scan, repo-arch-map
+- **Provides:** `repo-state-index`, `pkgbuild-scan`, `repo-arch-map`
 - **Maturity:** Implemented
 - **Language:** rust
 
