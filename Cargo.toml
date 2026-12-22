@@ -3,7 +3,7 @@ name = "SigmaOS-state"
 version = "0.2.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS state component — Arch package repo state scanner (archlinux/state inspired)"
+description = "Rust implementation of `archlinux/state`: the git packaging repository"
 
 [lib]
 name = "state"
