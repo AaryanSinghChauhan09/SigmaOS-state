@@ -1,6 +1,6 @@
 # SigmaOS-state
 
-- **Description:** Error types for the state component
+- **Description:** Rust implementation of `archlinux/state`: the git packaging repository
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 4 source file(s), ~359 non-empty LOC
 - **Tests:** `tests/` present
